@@ -4,8 +4,8 @@
   "appName": "Rapider Marketplace Seller Management",
   "repository": "",
   "version": "1.0.0",
-  "lastBuildTimestamp": "2026-11-01T11:40:44.680Z",
-  "lastCommit": "f3a4824",
+  "lastBuildTimestamp": "2026-11-02T09:47:02.862Z",
+  "lastCommit": "466f593",
   "summary": {
     "status": "qa_passed",
     "complianceRate": 100,
@@ -18,147 +18,147 @@
     "failedQaPasses": 0,
     "e2eSuitesCount": 0,
     "e2ePassedCount": 0,
-    "lastFullAudit": "2026-11-01T11:40:44.680Z",
+    "lastFullAudit": "2026-11-02T09:47:02.862Z",
     "lastE2ERun": null
   },
   "qaPasses": {
     "pass-01-routing": {
       "name": "pass-01-routing",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-02-swr": {
       "name": "pass-02-swr",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-03-data-models": {
       "name": "pass-03-data-models",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-04-modals": {
       "name": "pass-04-modals",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-05-drawers": {
       "name": "pass-05-drawers",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-06-responsive": {
       "name": "pass-06-responsive",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-07-themes": {
       "name": "pass-07-themes",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-08-notifications": {
       "name": "pass-08-notifications",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-09-payloads": {
       "name": "pass-09-payloads",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-10-components": {
       "name": "pass-10-components",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-11-e2e-expectations": {
       "name": "pass-11-e2e-expectations",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-12-asset-externalization": {
       "name": "pass-12-asset-externalization",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-13-manifest-sync": {
       "name": "pass-13-manifest-sync",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-14-ui-states": {
       "name": "pass-14-ui-states",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-15-security": {
       "name": "pass-15-security",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-16-accessibility": {
       "name": "pass-16-accessibility",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-17-input-formatting": {
       "name": "pass-17-input-formatting",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-18-kanban-list-views": {
       "name": "pass-18-kanban-list-views",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-19-ui-best-practices": {
       "name": "pass-19-ui-best-practices",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     },
     "pass-20-search-filters": {
       "name": "pass-20-search-filters",
       "status": "passed",
-      "lastRun": "2026-11-01T11:40:44.680Z",
+      "lastRun": "2026-11-02T09:47:02.862Z",
       "pagesCovered": 12,
       "issuesFound": 0
     }
@@ -167,410 +167,254 @@
     "pages/dashboard/dashboard.html": {
       "pageName": "Marketplace Command Center",
       "route": "dashboard",
-      "fileHash": "sha256:baea8ff048f9d4f3ff03cf5cd167cbba03bc18ea1c128bb6b2cb690154f7920c",
-      "lastModified": "2026-11-01T11:40:44.574Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
+      "fileHash": "sha256:1aa573f884f23c1477492b236469b211b9568936a85411f0972e11a0102bd517",
+      "lastModified": "2026-11-02T09:47:02.748Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
       "status": "passed",
       "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
         "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
+        "linksTotal": 14,
+        "linksValid": 14,
         "nativeAlerts": 0,
         "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
+        "swrCalls": 0,
+        "modalsTotal": 0
       },
       "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
+      "warnings": []
     },
     "pages/accounts/accounts.html": {
       "pageName": "Connected Channels",
       "route": "accounts",
-      "fileHash": "sha256:e8471c80581cb2530ea4f45e35e9a625d14d2731487726f51c4211ec7880a7e3",
-      "lastModified": "2026-11-01T11:40:44.574Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
+      "fileHash": "sha256:a01b817f1578755dce4052a7937691a47341c4bc801d23e3dc2e8c0593d798b4",
+      "lastModified": "2026-11-02T09:47:02.749Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
       "status": "passed",
       "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
         "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
+        "linksTotal": 14,
+        "linksValid": 14,
         "nativeAlerts": 0,
         "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
+        "swrCalls": 0,
+        "modalsTotal": 0
       },
       "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
+      "warnings": []
     },
     "pages/profitability/profitability.html": {
       "pageName": "Channel Margin Analytics",
       "route": "profitability",
-      "fileHash": "sha256:2f92b82106d91e408e6bc1059f7e1a2ad9d1c66e003858be1880f348cdb500d8",
-      "lastModified": "2026-11-01T11:40:44.575Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
+      "fileHash": "sha256:b5b169ee069376e833e4082c93028e50da8152e6c37682472a5b5c3a3dab932a",
+      "lastModified": "2026-11-02T09:47:02.750Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
       "status": "passed",
       "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/listings/listings.html": {
-      "pageName": "Channel Listings",
-      "route": "listings",
-      "fileHash": "sha256:42ea430fb9369bd2cf06b7b64d321c27707551eaafd2fe7f8a49724566db7280",
-      "lastModified": "2026-11-01T11:40:44.575Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/category-mappings/category-mappings.html": {
-      "pageName": "Taxonomy & Attribute Maps",
-      "route": "category-mappings",
-      "fileHash": "sha256:c9b5cd0098b4e9d5cc9b44fbe6481a486e2ab47d3e9e652f32a4645e010027b0",
-      "lastModified": "2026-11-01T11:40:44.575Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/offers/offers.html": {
-      "pageName": "Offers, Stock & Buy Box",
-      "route": "offers",
-      "fileHash": "sha256:68d6d6647912d02981e93c00fe0ed9ca1d7de9ec050aa5ab30c3a73fdc63f02f",
-      "lastModified": "2026-11-01T11:40:44.576Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/feed-diagnostics/feed-diagnostics.html": {
-      "pageName": "Feed Queue & Errors",
-      "route": "feed-diagnostics",
-      "fileHash": "sha256:a71a8791bf7ab1ed4c07bdf0405f5edbfbeb5f2227d6996734c4f301b64a27bf",
-      "lastModified": "2026-11-01T11:40:44.576Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/order-sync/order-sync.html": {
-      "pageName": "Marketplace Orders & SLAs",
-      "route": "order-sync",
-      "fileHash": "sha256:054032d328516784627500ae40a582476fc65c83cbd8964113c988459f10dcde",
-      "lastModified": "2026-11-01T11:40:44.576Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/settlements/settlements.html": {
-      "pageName": "Payouts & Reconciliation",
-      "route": "settlements",
-      "fileHash": "sha256:af1eb397bedc382421e2d6c6a8c39fc53f9f55026673ac1f4621e22a0958864b",
-      "lastModified": "2026-11-01T11:40:44.577Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 8,
-        "buttonsWithActions": 8,
-        "deadButtons": 0,
-        "linksTotal": 12,
-        "linksValid": 12,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 2,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/listing-detail/listing-detail.html": {
-      "pageName": "Listing & Variation Inspector",
-      "route": "listing-detail",
-      "fileHash": "sha256:a9bde6f6cbe84374ee8e1c13b09864ebe7098b1d43342d958e1ed06c39363b38",
-      "lastModified": "2026-11-01T11:40:44.577Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 9,
-        "buttonsWithActions": 9,
-        "deadButtons": 0,
-        "linksTotal": 14,
-        "linksValid": 14,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 0,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/order-sync-detail/order-sync-detail.html": {
-      "pageName": "Marketplace Order Bridge Detail",
-      "route": "order-sync-detail",
-      "fileHash": "sha256:af0efed39550b217b661771cdd52a8f0e1a46ad09a6ca8962ff930affeae24ca",
-      "lastModified": "2026-11-01T11:40:44.577Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 9,
-        "buttonsWithActions": 9,
-        "deadButtons": 0,
-        "linksTotal": 14,
-        "linksValid": 14,
-        "nativeAlerts": 0,
-        "contrastCompliant": true,
-        "swrCalls": 0,
-        "modalsTotal": 1
-      },
-      "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
-    },
-    "pages/settlement-detail/settlement-detail.html": {
-      "pageName": "Settlement Statement Workbench",
-      "route": "settlement-detail",
-      "fileHash": "sha256:545e40e8624fffc76f83b39d7054c55780434fcfeac6abd1dd9f2512ec1c3285",
-      "lastModified": "2026-11-01T11:40:44.578Z",
-      "lastTested": "2026-11-01T11:40:44.680Z",
-      "status": "passed",
-      "metrics": {
-        "buttonsTotal": 7,
-        "buttonsWithActions": 7,
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
         "deadButtons": 0,
         "linksTotal": 14,
         "linksValid": 14,
         "nativeAlerts": 0,
         "contrastCompliant": true,
         "swrCalls": 1,
-        "modalsTotal": 1
+        "modalsTotal": 0
       },
       "issues": [],
-      "warnings": [
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_LIGHT_BACKGROUND",
-          "message": "Container has \"bg-white\" without a corresponding \"dark:bg-*\" variant class (sidebar w-64 bg-white border-r border-slate-200 fl).",
-          "snippet": "<div class=\"sidebar w-64 bg-white border-r border-slate-200 flex flex-col justify-between shrink-0 transition-all duration-300 z-30 select-none\">"
-        },
-        {
-          "rule": "Pass 11: Dark & Light Theme Compliance",
-          "type": "HARDCODED_DARK_TEXT",
-          "message": "Text has hardcoded dark color without a corresponding \"dark:text-*\" variant (bg-slate-50 text-slate-900 font-sans antialiased m).",
-          "snippet": "<div class=\"bg-slate-50 text-slate-900 font-sans antialiased min-h-screen flex\">"
-        }
-      ]
+      "warnings": []
+    },
+    "pages/listings/listings.html": {
+      "pageName": "Channel Listings",
+      "route": "listings",
+      "fileHash": "sha256:1c1548bab7a28ffc5125b4e71d898350ce2559659c9fae3b77ee04830571c8ca",
+      "lastModified": "2026-11-02T09:47:02.751Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
+        "deadButtons": 0,
+        "linksTotal": 14,
+        "linksValid": 14,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 0,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/category-mappings/category-mappings.html": {
+      "pageName": "Taxonomy & Attribute Maps",
+      "route": "category-mappings",
+      "fileHash": "sha256:6e4f9d10cc02a0b7f2e278a197d881c8418db4873ecbedb35f37250e13fbc7a8",
+      "lastModified": "2026-11-02T09:47:02.751Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
+        "deadButtons": 0,
+        "linksTotal": 14,
+        "linksValid": 14,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 1,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/offers/offers.html": {
+      "pageName": "Offers, Stock & Buy Box",
+      "route": "offers",
+      "fileHash": "sha256:ec244397f1e9e3ef335473a4f77d900d76808db0faa0fdc35ce7e3be52a0dbad",
+      "lastModified": "2026-11-02T09:47:02.752Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
+        "deadButtons": 0,
+        "linksTotal": 14,
+        "linksValid": 14,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 1,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/feed-diagnostics/feed-diagnostics.html": {
+      "pageName": "Feed Queue & Errors",
+      "route": "feed-diagnostics",
+      "fileHash": "sha256:6303dc3934bb465521fb893a1d9293bd597ce6c649b87b68dc731a0ed4245c8a",
+      "lastModified": "2026-11-02T09:47:02.752Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
+        "deadButtons": 0,
+        "linksTotal": 14,
+        "linksValid": 14,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 0,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/order-sync/order-sync.html": {
+      "pageName": "Marketplace Orders & SLAs",
+      "route": "order-sync",
+      "fileHash": "sha256:66040da976a5fcf442fd3dfcfcfd55040e3ce88cf69dd1be39b9a082ef22c8aa",
+      "lastModified": "2026-11-02T09:47:02.752Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
+        "deadButtons": 0,
+        "linksTotal": 14,
+        "linksValid": 14,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 1,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/settlements/settlements.html": {
+      "pageName": "Payouts & Reconciliation",
+      "route": "settlements",
+      "fileHash": "sha256:e9fa1384eb581823d130015362330eb0247c38580a6a1b535e5331f66543f256",
+      "lastModified": "2026-11-02T09:47:02.753Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 6,
+        "buttonsWithActions": 6,
+        "deadButtons": 0,
+        "linksTotal": 14,
+        "linksValid": 14,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 1,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/listing-detail/listing-detail.html": {
+      "pageName": "Listing & Variation Inspector",
+      "route": "listing-detail",
+      "fileHash": "sha256:59d9530f5e856294a3552b6a1ca5d4171824382aa8138a7776c3ffc58c605e9e",
+      "lastModified": "2026-11-02T09:47:02.753Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 5,
+        "buttonsWithActions": 5,
+        "deadButtons": 0,
+        "linksTotal": 15,
+        "linksValid": 15,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 0,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/order-sync-detail/order-sync-detail.html": {
+      "pageName": "Marketplace Order Bridge Detail",
+      "route": "order-sync-detail",
+      "fileHash": "sha256:6b2a2093bef0aaa0800b3a370f17d6eb2118e6785fef68617727da734388edee",
+      "lastModified": "2026-11-02T09:47:02.753Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 5,
+        "buttonsWithActions": 5,
+        "deadButtons": 0,
+        "linksTotal": 15,
+        "linksValid": 15,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 0,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
+    },
+    "pages/settlement-detail/settlement-detail.html": {
+      "pageName": "Settlement Statement Workbench",
+      "route": "settlement-detail",
+      "fileHash": "sha256:af25f06dd8462d19dd63ee788c9a462b3862b751438376e3932f922f1518aed4",
+      "lastModified": "2026-11-02T09:47:02.753Z",
+      "lastTested": "2026-11-02T09:47:02.862Z",
+      "status": "passed",
+      "metrics": {
+        "buttonsTotal": 5,
+        "buttonsWithActions": 5,
+        "deadButtons": 0,
+        "linksTotal": 15,
+        "linksValid": 15,
+        "nativeAlerts": 0,
+        "contrastCompliant": true,
+        "swrCalls": 0,
+        "modalsTotal": 0
+      },
+      "issues": [],
+      "warnings": []
     }
   },
   "e2eSuites": {
@@ -580,6 +424,16 @@
     "suites": []
   },
   "history": [
+    {
+      "timestamp": "2026-11-02T09:47:02.862Z",
+      "action": "qa_full_audit",
+      "commit": "466f593",
+      "complianceRate": 100,
+      "pagesAudited": 12,
+      "status": "passed",
+      "agent": "Antigravity",
+      "details": "12/12 pages passed. Completed 20/20 QA passes."
+    },
     {
       "timestamp": "2026-11-01T11:40:44.680Z",
       "action": "qa_full_audit",
